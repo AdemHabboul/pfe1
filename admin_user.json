@@ -1,0 +1,10 @@
+{
+  "nom": "Admin",
+  "prenom": "System",
+  "email": "admin@test.com",
+  "password": "Admin123!",
+  "role": "ADMINISTRATEUR",
+  "poste": "Administrateur Système",
+  "departement": "IT",
+  "statut": true
+}
